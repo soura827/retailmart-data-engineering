@@ -1,0 +1,15 @@
+I developed a RetailMart Data Engineering project using Python, SQL and SQLite.
+
+The main objective was to build an ETL workflow to process retail business data, including customer, product and order information.
+
+First, I created source datasets in CSV format. I used Python and Pandas to extract the data and perform cleaning and transformations.
+
+Next, I performed data validation checks to identify duplicate records, missing values, invalid customer and product references, incorrect quantities and invalid dates.
+
+After validation, I loaded the processed datasets into SQLite database tables using Python.
+
+Then, I used SQL queries to generate product-wise and city-wise sales reports. I also created Gold-layer datasets containing aggregated business information.
+
+Finally, I uploaded the project to GitHub using Git for version control.
+
+This project helped me understand the complete ETL workflow, data quality checks, database loading and SQL-based reporting.
