@@ -1,0 +1,11 @@
+order_id,customer_id,product_id,quantity,order_date,order_status,product_name,category,price,total_amount
+O101,101,P01,1,2026-11-25,Completed,Laptop,Electronics,55000.0,55000.0
+O102,102,P02,2,2026-11-25,Completed,Mobile,Electronics,20000.0,40000.0
+O103,101,P03,3,2026-11-26,Completed,Headphones,Accessories,2000.0,6000.0
+O104,104,P04,2,2026-11-26,Pending,Keyboard,Accessories,1500.0,3000.0
+O105,103,P05,1,2026-11-27,Completed,Monitor,Electronics,12000.0,12000.0
+O106,105,P02,1,2026-11-28,Cancelled,Mobile,Electronics,20000.0,20000.0
+O107,106,P03,2,2026-11-29,Completed,Headphones,Accessories,2000.0,4000.0
+O108,102,P01,1,2026-11-30,Completed,Laptop,Electronics,55000.0,55000.0
+O109,104,P05,2,2026-12-01,Pending,Monitor,Electronics,12000.0,24000.0
+O110,103,P04,4,2026-12-02,Completed,Keyboard,Accessories,1500.0,6000.0
